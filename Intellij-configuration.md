@@ -26,7 +26,7 @@ The three elements given above point to a specific version of a project letting 
 
 Your project structure should look as follows:
 
-![Intellij Setup 03](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_03.png)
+![Intellij Setup 03](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_03.PNG)
 
 If you are missing the web.xml make sure you added the Web Application Framework.
 Open the **Add Frameworks Support** dialog again. This time, select **Web Application** and ensure that **Create web.xml** is checked.
@@ -93,7 +93,7 @@ Inside of this package, create a resource such as HelloWorld.java:
 Open the project structure dialog
     File -> Project Structure -> Artifacts -> Add -> Web Application Exploded -> From Module with Dependencies -> Your Module
 
-![Intellij Setup 07](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_07.png)
+![Intellij Setup 07](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_07.PNG)
 
 Give your artifact a meaningful name, because the name will be part of the url to reach the web services.
 Make sure you add all dependencies you need on the server to the run the web services.
@@ -106,17 +106,17 @@ To add dependencies **right click** it and choose **Put into /WEB-INF/libs**
                      Add -> Use type SFTP or whatever works for you
 
 Set connection parameters:
-![Intellij Setup 04](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_04.png)
+![Intellij Setup 04](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_04.PNG)
 
 Add mapping:
-![Intellij Setup 05](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_05.png)
+![Intellij Setup 05](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_05.PNG)
 
 ### Creating a Run & Debug Configuration
 Before Tomcat can serve your application, you’ll need to set it up. Do this by creating a new run configuration. This is done by navigating through **Run > Edit Configurations… > “+” > Tomcat Server > Remote**. Name this whatever you like.
 During this step, we need to select the artifact for Tomcat to deploy. Choose the **Deployment **tab, clicking **“+”**, and choosing **Artifact**…
 Select the only artifact listed then choose **Apply **and finally **OK**.
 
-![Intellij Setup 06](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_06.png)
+![Intellij Setup 06](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_06.PNG)
 
 
 ## Configuring your Servlet
