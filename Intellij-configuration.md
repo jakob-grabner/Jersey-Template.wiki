@@ -5,9 +5,7 @@ Based on [this.](https://medium.com/@jamsesso/starting-out-with-jersey-apache-to
 
 To create a new project, open up the New Project dialog in IntelliJ. In the left menu, select **Java Enterprise**. To the right, select **RESTful Web Service**. Below, change the radio selection from **Download **to **Set up library later**. We will be using **Maven **to download and manage our libraries.
 
-![Intellij Setup 01](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_01.png)
-
-You can continue through the rest of the steps as per normal.
+![Intellij Setup 01](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_01.PNG)
 
 ## Adding Maven Support
 
@@ -23,7 +21,7 @@ Once this is done, the **pom.xml** file will open in the editor. You will need t
 
 The three elements given above point to a specific version of a project letting Maven knows who we are dealing with, and when in its software lifecycle we want them.
 
-![Intellij Setup 02](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_02.png)
+![Intellij Setup 02](https://raw.githubusercontent.com/jakob-grabner/Jersey-Template/master/documentation/media/Intellij_02.PNG)
 
 
 Your project structure should look as follows:
